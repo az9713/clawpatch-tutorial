@@ -7,6 +7,8 @@
 > | [How it works](internal_docs/how-it-works.md) | Full architecture: mapping phases, review pipeline, fix flow, state machine |
 > | [Prompt design](internal_docs/prompt-design.md) | The secret sauce — how every AI prompt is built and why it produces accurate findings |
 > | [Testing journal](internal_docs/testing-journal.md) | Running clawpatch on `pi-main` and on itself — all runs, errors, and findings documented |
+>
+> See also: [I Tried NEW Clawpatch for Codex: "Optimized" Code Review](https://www.youtube.com/watch?v=MRSHPXbxd1g) — another hands-on clawpatch demo by [@steipete](https://x.com/steipete/status/2055657966515155293).
 
 Automated code review that lands fixes.
 
